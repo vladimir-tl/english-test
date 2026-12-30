@@ -206,14 +206,14 @@ Her manager was impressed by both her progress and her ability to communicate cl
     tags: ['career', 'job-offer'],
     level: 'B1',
     title: { ru: 'Оффер для Марии', en: 'Maria’s job offer', et: 'Maria tööpakkumine' },
-    audio: '/audio/b1/maria-job-offer.mp3',
+    audio: '/audio/b1/maria-job-offer-v2.mp3',
     intro: 'You will hear a phone call between a recruiter and a candidate about a job offer. Listen carefully, then answer the questions.',
     topic: 'job-offer',
     transcript: `Thomas: Hi Maria, this is Thomas from Nordic Apps. Is this a good time to talk?
 
 Maria: Hi Thomas. Yes, it is.
 
-Thomas: Great. I have some good news. The team really enjoyed meeting you last week, and we’d like to offer you the position of QA engineer.
+Thomas: Great. I have some good news. The team really enjoyed meeting you last week, and we’d like to offer you the position of quality assurance engineer.
 
 Maria: That’s wonderful, thank you! Could you tell me more about the job offer?
 
@@ -255,7 +255,7 @@ Maria: Thank you, Thomas. I’ll read it carefully and get back to you by Friday
 
 Thomas: Perfect. Have a nice day, Maria!`,
     questions: [
-      { prompt: 'Why is Thomas calling Maria?', options: ['To invite her to a second interview.', 'To offer her a job as a QA engineer.', 'To ask for more information about her CV.', 'To introduce her to the team lead.'], answer: 1, explain: 'Thomas says they would like to offer her the position of QA engineer.' },
+      { prompt: 'Why is Thomas calling Maria?', options: ['To invite her to a second interview.', 'To offer her a job as a quality assurance engineer.', 'To ask for more information about her CV.', 'To introduce her to the team lead.'], answer: 1, explain: 'Thomas says they would like to offer her the position of quality assurance engineer.' },
       { prompt: 'What starting salary does the company offer?', options: ['2,800 euros a month before tax.', '2,800 euros a month after tax.', '3,000 euros a month before tax.', '3,100 euros a month after tax.'], answer: 0, explain: 'The salary is 2,800 euros gross, which means before tax.' },
       { prompt: 'Which benefits does Thomas mention?', options: ['Health insurance and a company car.', 'A sports budget and extra holidays.', 'A training budget and free lunches.', 'Health insurance and a training budget.'], answer: 3, explain: 'The benefits are health insurance and 600 euros a year for training.' },
       { prompt: 'How does Maria explain why she expected a higher salary?', options: ['She has another job offer.', 'She earns more in her current job.', 'She refers to her experience.', 'She lives far from the office.'], answer: 2, explain: 'She says, “Based on my experience, I was expecting something closer to 3,100 euros.”' },
