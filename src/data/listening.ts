@@ -202,6 +202,72 @@ Her manager was impressed by both her progress and her ability to communicate cl
     ],
   },
   {
+    slug: 'maria-job-offer',
+    tags: ['career', 'job-offer'],
+    level: 'B1',
+    title: { ru: 'Оффер для Марии', en: 'Maria’s job offer', et: 'Maria tööpakkumine' },
+    audio: '/audio/b1/maria-job-offer.mp3',
+    intro: 'You will hear a phone call between a recruiter and a candidate about a job offer. Listen carefully, then answer the questions.',
+    topic: 'job-offer',
+    transcript: `Thomas: Hi Maria, this is Thomas from Nordic Apps. Is this a good time to talk?
+
+Maria: Hi Thomas. Yes, it is.
+
+Thomas: Great. I have some good news. The team really enjoyed meeting you last week, and we’d like to offer you the position of QA engineer.
+
+Maria: That’s wonderful, thank you! Could you tell me more about the job offer?
+
+Thomas: Of course. The salary is 2,800 euros a month.
+
+Maria: Is that gross or net?
+
+Thomas: That’s gross, so before tax. There are also some benefits: health insurance and a budget of 600 euros a year for training.
+
+Maria: The training budget sounds very useful. May I ask about the salary, though? Based on my experience, I was expecting something closer to 3,100 euros. Is there any flexibility?
+
+Thomas: I understand. We can’t offer 3,100 at the moment. However, there is a probation period of four months. If everything goes well, we could increase your salary to 3,000 after that.
+
+Maria: That sounds fair. Could you include that in the written offer?
+
+Thomas: Yes, no problem.
+
+Maria: Thank you. I’d also like to ask about remote work. Is it possible to work from home?
+
+Thomas: Yes, we have a hybrid model. Everyone comes to the office on Tuesdays and Thursdays. On the other days, you can work from home. But during your first two weeks, we’d like you to be in the office every day, so you can get to know the team.
+
+Maria: That makes sense. And when would you like me to start?
+
+Thomas: Ideally, on the first of February. Would that work for you?
+
+Maria: I’m afraid that’s too early. My notice period is one month, and I need to finish a project at my current job. Could I start on the first of March instead?
+
+Thomas: I’ll need to check with the team lead, but I don’t think it will be a problem.
+
+Maria: Great. The offer sounds very interesting, but I’d like a few days to consider it. When do you need my answer?
+
+Thomas: Could you let me know by Friday?
+
+Maria: Yes, Friday is fine. Could you send me all the details in writing?
+
+Thomas: Sure. I’ll email you the offer this afternoon. If you have any questions, just call me.
+
+Maria: Thank you, Thomas. I’ll read it carefully and get back to you by Friday.
+
+Thomas: Perfect. Have a nice day, Maria!`,
+    questions: [
+      { prompt: 'Why is Thomas calling Maria?', options: ['To invite her to a second interview.', 'To offer her a job as a QA engineer.', 'To ask for more information about her CV.', 'To introduce her to the team lead.'], answer: 1, explain: 'Thomas says they would like to offer her the position of QA engineer.' },
+      { prompt: 'What starting salary does the company offer?', options: ['2,800 euros a month before tax.', '2,800 euros a month after tax.', '3,000 euros a month before tax.', '3,100 euros a month after tax.'], answer: 0, explain: 'The salary is 2,800 euros gross, which means before tax.' },
+      { prompt: 'Which benefits does Thomas mention?', options: ['Health insurance and a company car.', 'A sports budget and extra holidays.', 'A training budget and free lunches.', 'Health insurance and a training budget.'], answer: 3, explain: 'The benefits are health insurance and 600 euros a year for training.' },
+      { prompt: 'How does Maria explain why she expected a higher salary?', options: ['She has another job offer.', 'She earns more in her current job.', 'She refers to her experience.', 'She lives far from the office.'], answer: 2, explain: 'She says, “Based on my experience, I was expecting something closer to 3,100 euros.”' },
+      { prompt: 'What could happen after the four-month probation period?', options: ['Maria’s salary could go up to 3,000 euros.', 'Maria’s salary could go up to 3,100 euros.', 'Maria could work only from home.', 'Maria could become a team lead.'], answer: 0, explain: 'If everything goes well, the company could increase her salary to 3,000 euros.' },
+      { prompt: 'Where will Maria work during her first two weeks?', options: ['At home every day.', 'In the office on Tuesdays and Thursdays only.', 'In the office every day.', 'At home on Tuesdays and Thursdays only.'], answer: 2, explain: 'During the first two weeks, she should be in the office every day to get to know the team.' },
+      { prompt: 'Why can’t Maria start on the first of February?', options: ['She is going on holiday.', 'She has a one-month notice period and a project to finish.', 'She wants to complete a training course first.', 'She needs time to move to another city.'], answer: 1, explain: 'Her notice period is one month, and she needs to finish a project at her current job.' },
+      { prompt: 'What does Thomas say about starting on the first of March?', options: ['It is definitely too late.', 'It has already been agreed with the team lead.', 'Maria needs to ask her current manager.', 'He needs to check, but it will probably be fine.'], answer: 3, explain: 'He needs to check with the team lead, but he doesn’t think it will be a problem.' },
+      { prompt: 'What does Maria decide about the offer during the call?', options: ['She will think about it and answer by Friday.', 'She accepts it immediately.', 'She politely declines it.', 'She will answer after the first of March.'], answer: 0, explain: 'She wants a few days to consider the offer and will reply by Friday.' },
+      { prompt: 'What will Thomas do this afternoon?', options: ['Call Maria again.', 'Meet Maria in the office.', 'Send Maria the offer by email.', 'Interview another candidate.'], answer: 2, explain: 'He says, “I’ll email you the offer this afternoon.”' },
+    ],
+  },
+  {
     slug: 'demo-kristiina-designer',
     tags: ['demo'],
     level: 'B1',
