@@ -268,6 +268,68 @@ Thomas: Perfect. Have a nice day, Maria!`,
     ],
   },
   {
+    slug: 'nora-requirements',
+    tags: ['requirements'],
+    level: 'B1',
+    title: { ru: 'Нора уточняет требования', en: 'Nora clarifies requirements', et: 'Nora täpsustab nõudeid' },
+    audio: '/audio/b1/nora-requirements.mp3',
+    intro: 'You will hear an analyst and a client, who runs a gym, discussing a new feature in the gym’s app. Listen carefully, then answer the questions.',
+    topic: 'requirements',
+    transcript: `Nora: Hi Mark, thanks for joining. I’d like to clarify a few requirements for the new cancel button before the team starts working on it.
+
+Mark: Sure, Nora. Go ahead.
+
+Nora: The user story says: “As a gym member, I want to cancel a class easily.” What do you mean by “easily”?
+
+Mark: Good question. At the moment, people have to call us to cancel. I want them to do it in the app, in no more than two steps.
+
+Nora: Great, that’s much clearer. Can members cancel at any time?
+
+Mark: No. They can cancel for free up to twelve hours before the class. After that, they lose the class from their plan.
+
+Nora: And should the app warn them about that?
+
+Mark: Yes, definitely. They should see a short message before they confirm.
+
+Nora: Okay. Now, an edge case. What happens if the trainer cancels the class?
+
+Mark: Oh, I hadn’t thought about that. In that case, members should always get their class back, even at the last minute.
+
+Nora: I’ll add that to the acceptance criteria. I also made an assumption that everyone will get a confirmation by email. Is that right?
+
+Mark: Not exactly. Most of our members don’t read emails. A notification in the app would be better.
+
+Nora: I’m glad I asked. What about the waiting list? If someone cancels, should the next person get the place automatically?
+
+Mark: I’d love that, but is it a lot of work?
+
+Nora: I think it would take about two more weeks.
+
+Mark: Then let’s leave it out of scope for this release. The cancel button is more important, because we need it by the tenth of April.
+
+Nora: All right. Just to confirm: two steps, free cancellation up to twelve hours before the class, and a notification in the app. The waiting list will come later.
+
+Mark: That’s correct.
+
+Nora: Perfect. I’ll write a summary and send it to you tomorrow morning. Could you check it and reply by Thursday?
+
+Mark: Of course. Thanks for asking all these questions, Nora. It’s better to find these things now than after the release.
+
+Nora: Exactly! Have a good day, Mark.`,
+    questions: [
+      { prompt: 'Why does Nora want to talk to Mark?', options: ['To show him the finished feature.', 'To report a bug in the app.', 'To clarify requirements before the work starts.', 'To agree on the price of the project.'], answer: 2, explain: 'She wants to clarify a few requirements before the team starts working.' },
+      { prompt: 'How do gym members cancel a class at the moment?', options: ['They call the gym.', 'They send an email.', 'They use the app.', 'They tell the trainer in person.'], answer: 0, explain: 'At the moment, people have to call the gym to cancel.' },
+      { prompt: 'What does Mark mean by “easily”?', options: ['Without paying anything.', 'At any time of the day.', 'Without logging in.', 'In the app, in no more than two steps.'], answer: 3, explain: 'He wants members to cancel in the app, in no more than two steps.' },
+      { prompt: 'What happens if a member cancels six hours before the class?', options: ['The member gets the class back.', 'The member loses the class from the plan.', 'The member moves to the waiting list.', 'The member has to call the gym.'], answer: 1, explain: 'Free cancellation is possible only up to twelve hours before the class. After that, members lose the class.' },
+      { prompt: 'What should members see before they confirm a late cancellation?', options: ['A list of other classes.', 'The trainer’s phone number.', 'A short warning message.', 'A form with questions.'], answer: 2, explain: 'The app should warn them with a short message before they confirm.' },
+      { prompt: 'What should happen if the trainer cancels the class?', options: ['Members should always get their class back.', 'Members should get their class back only if it is early.', 'Members should get a free drink.', 'Members should choose another trainer.'], answer: 0, explain: 'Members should always get their class back, even at the last minute.' },
+      { prompt: 'Which of Nora’s assumptions was wrong?', options: ['That members use the app.', 'That members would get a confirmation by email.', 'That classes have a waiting list.', 'That trainers can cancel classes.'], answer: 1, explain: 'Most members don’t read emails, so a notification in the app is better.' },
+      { prompt: 'Why is the automatic waiting list out of scope for this release?', options: ['Mark doesn’t like the idea.', 'Members didn’t ask for it.', 'The team doesn’t know how to build it.', 'It would take about two more weeks.'], answer: 3, explain: 'It would take about two more weeks, and the cancel button is needed by the tenth of April.' },
+      { prompt: 'What will Nora do tomorrow morning?', options: ['Send Mark a summary.', 'Call Mark again.', 'Start building the button.', 'Visit the gym.'], answer: 0, explain: 'She will write a summary and send it to Mark tomorrow morning.' },
+      { prompt: 'Why does Mark thank Nora for her questions?', options: ['They made the project cheaper.', 'They helped him find new members.', 'It is better to find problems before the release than after it.', 'They made the meeting shorter.'], answer: 2, explain: 'He says it is better to find these things now than after the release.' },
+    ],
+  },
+  {
     slug: 'demo-kristiina-designer',
     tags: ['demo'],
     level: 'B1',
