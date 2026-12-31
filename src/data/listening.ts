@@ -169,6 +169,78 @@ Alex practised this skill with a colleague twice a week. He could use the main t
     ],
   },
   {
+    slug: 'sofia-small-talk',
+    tags: ['small-talk'],
+    level: 'A2',
+    title: { ru: 'София и Даниэль: small talk', en: 'Sofia and Daniel: small talk', et: 'Sofia ja Daniel: small talk' },
+    audio: '/audio/a2/sofia-small-talk.mp3',
+    intro: 'You will hear two colleagues, Sofia and Daniel, talking during a coffee break on Monday morning. Listen carefully, then answer the questions.',
+    topic: 'small-talk',
+    transcript: `Sofia: Good morning, Daniel! How are you?
+
+Daniel: Hi, Sofia! Pretty good, thanks. And you?
+
+Sofia: I’m fine, thanks. I just need some coffee. How was your weekend?
+
+Daniel: It was quiet. My daughter was ill, so we stayed at home. We watched films and made pizza.
+
+Sofia: Oh, I’m sorry to hear that. Is she better now?
+
+Daniel: Yes, much better, thank you. She went back to school today. What about you? What did you do?
+
+Sofia: I visited my parents. They live near the sea. It was cold and windy, but we went for a long walk on the beach.
+
+Daniel: Sounds great! How often do you visit them?
+
+Sofia: Usually once a month. It takes two hours by train.
+
+Daniel: That’s not too bad. By the way, how long have you been working here?
+
+Sofia: Only two months, but I really like it. The people are very friendly.
+
+Daniel: I’m happy to hear that. And what are you working on at the moment?
+
+Sofia: I’m testing the new payment page. I’m quite busy this week, because we have a release on Friday. And you?
+
+Daniel: I’m finishing a report. I have to send it before my holiday.
+
+Sofia: Oh, are you going on holiday? Where are you going?
+
+Daniel: To Italy, next week! We’re going to spend five days in Rome.
+
+Sofia: How nice! Have you been there before?
+
+Daniel: No, it’s my first time. Have you?
+
+Sofia: Yes, twice. The food is wonderful, but the city centre is always full of people. You should visit the museums early in the morning.
+
+Daniel: Thanks, that’s a good idea. Do you know any good restaurants there?
+
+Sofia: Yes, I know a small family restaurant near the river. I can send you the address.
+
+Daniel: Yes, please! Would you like to have lunch together on Wednesday? You can tell me more about Rome.
+
+Sofia: I’d love to. Is half past twelve okay?
+
+Daniel: Perfect. Anyway, I’d better go. I have a meeting in five minutes.
+
+Sofia: Sure. Have a good day, Daniel. Talk to you later!
+
+Daniel: You too, Sofia. See you!`,
+    questions: [
+      { prompt: 'Why did Daniel stay at home at the weekend?', options: ['He had a lot of work.', 'His daughter was ill.', 'The weather was bad.', 'He was tired.'], answer: 1, explain: 'His daughter was ill, so they stayed at home.' },
+      { prompt: 'What did Daniel’s family do at home?', options: ['They played games.', 'They cleaned the house.', 'They read books.', 'They watched films and made pizza.'], answer: 3, explain: 'They watched films and made pizza.' },
+      { prompt: 'What did Sofia do at the weekend?', options: ['She visited her parents.', 'She went to a museum.', 'She stayed at home.', 'She went to Italy.'], answer: 0, explain: 'She visited her parents, who live near the sea.' },
+      { prompt: 'How often does Sofia usually visit her parents?', options: ['Every weekend.', 'Twice a month.', 'Once a month.', 'Once a year.'], answer: 2, explain: 'She usually visits them once a month.' },
+      { prompt: 'How long has Sofia been working at the company?', options: ['Two weeks.', 'Two months.', 'Five months.', 'Two years.'], answer: 1, explain: 'She has been working there for only two months.' },
+      { prompt: 'Why is Sofia busy this week?', options: ['There is a release on Friday.', 'She is going on holiday.', 'She has to finish a report.', 'She has a lot of meetings.'], answer: 0, explain: 'She is testing the new payment page, and there is a release on Friday.' },
+      { prompt: 'What does Daniel have to do before his holiday?', options: ['Test the payment page.', 'Buy train tickets.', 'Call his parents.', 'Send a report.'], answer: 3, explain: 'He is finishing a report and has to send it before his holiday.' },
+      { prompt: 'How many times has Daniel been to Rome before?', options: ['Once.', 'Twice.', 'Never.', 'Five times.'], answer: 2, explain: 'It is his first time in Rome. Sofia has been there twice.' },
+      { prompt: 'What does Sofia say about the museums in Rome?', options: ['They are very expensive.', 'Daniel should go there early in the morning.', 'They are near the river.', 'They are closed on Mondays.'], answer: 1, explain: 'The city centre is always full of people, so he should visit the museums early in the morning.' },
+      { prompt: 'What are Sofia and Daniel going to do on Wednesday?', options: ['Have lunch together.', 'Go to a meeting.', 'Travel to Rome.', 'Have a coffee break.'], answer: 0, explain: 'They are going to have lunch together at half past twelve.' },
+    ],
+  },
+  {
     slug: 'anna-internship',
     tags: ['career', 'interview'],
     level: 'B1',
