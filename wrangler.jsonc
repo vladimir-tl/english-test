@@ -1,0 +1,12 @@
+{
+  // Static site: Cloudflare Workers Builds runs `npm run build`, then `npx wrangler deploy` uploads dist.
+  // Don't delete this file: without it Wrangler configures the project itself on every deploy
+  // (installs @astrojs/cloudflare and rebuilds), and that broke the deploys in December 2026.
+  // The english-test.ee domain is attached in the Cloudflare dashboard.
+  "name": "english-test",
+  "compatibility_date": "2026-10-23",
+  "compatibility_flags": ["global_fetch_strictly_public"],
+  "workers_dev": true,
+  "preview_urls": true,
+  "assets": { "directory": "./dist" }
+}
