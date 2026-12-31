@@ -402,6 +402,74 @@ Nora: Exactly! Have a good day, Mark.`,
     ],
   },
   {
+    slug: 'emma-stakeholder-meeting',
+    tags: ['stakeholders'],
+    level: 'B1',
+    title: { ru: 'Эмма и встреча со стейкхолдером', en: 'Emma’s stakeholder meeting', et: 'Emma kohtumine huvipoolega' },
+    audio: '/audio/b1/emma-stakeholder-meeting.mp3',
+    intro: 'You will hear Emma, a project manager, talking to Peter, a stakeholder, about a new online shop. Listen carefully, then answer the questions.',
+    topic: 'stakeholders',
+    transcript: `Emma: Good afternoon, Peter. Thank you for finding time today. I’d like to give you a short overview of the new online shop.
+
+Peter: Good afternoon, Emma. Yes, please. Are we still on track?
+
+Emma: Mostly, yes. The design is finished, and the product pages are ready. However, we’re one week behind schedule with the payment part.
+
+Peter: I see. What happened?
+
+Emma: Our payment partner changed their system, so we had to rewrite some of our code.
+
+Peter: Sorry, I’m not a technical person. What does that mean for us?
+
+Emma: In simple terms, their system now speaks a different language, and we have to teach our shop to understand it.
+
+Peter: That’s clear, thank you. So what about the release date? We’ve told our customers it’s the fifteenth of May.
+
+Emma: We still expect to release on that day. We planned two extra weeks for problems like this, and we’ve used only one of them.
+
+Peter: Good. Are there any other risks?
+
+Emma: One, yes. We’re still waiting for the product photos from the marketing team. If we don’t get them by the end of April, the release will be delayed.
+
+Peter: I didn’t know that. I’ll talk to them today.
+
+Emma: That would really help.
+
+Peter: And what about the budget?
+
+Emma: We’re within budget. So far, we’ve spent about sixty percent of the money.
+
+Peter: Excellent. One more question. Could we add gift cards before the release? Our customers often ask for them.
+
+Emma: We could, but only if we remove something else. For example, we could move customer reviews to the next version.
+
+Peter: Hmm, no. Reviews are important for sales. Let’s add gift cards in the summer.
+
+Emma: That sounds sensible. I’ll put them on the plan for June.
+
+Peter: Great. And when can we see a demo?
+
+Emma: Next Tuesday at two o’clock. You’ll be able to try the shop yourself and tell us what you think.
+
+Peter: Perfect. I’d like to invite two colleagues from customer support, if that’s all right.
+
+Emma: Of course. So, to sum up: we expect to release on the fifteenth of May, we’re within budget, and the main risk is the product photos. I’ll keep you updated by email every Friday.
+
+Peter: Thank you, Emma. That was very clear.`,
+    questions: [
+      { prompt: 'Which part of the project is behind schedule?', options: ['The design.', 'The product pages.', 'The payment part.', 'The customer reviews.'], answer: 2, explain: 'The design and product pages are ready, but the payment part is one week behind schedule.' },
+      { prompt: 'What caused the delay?', options: ['The payment partner changed their system.', 'The team was too small.', 'The budget was too low.', 'Peter changed the requirements.'], answer: 0, explain: 'The payment partner changed their system, so the team had to rewrite some code.' },
+      { prompt: 'Why does Emma compare the system to a language?', options: ['Because the shop will be in two languages.', 'Because the partner is from another country.', 'Because Peter wants to learn programming.', 'Because Peter is not a technical person.'], answer: 3, explain: 'Peter says he is not a technical person, so Emma explains the problem in simple terms.' },
+      { prompt: 'Why does Emma still expect to release on the fifteenth of May?', options: ['The team will work at weekends.', 'The plan included two extra weeks for problems.', 'The partner will do part of the work.', 'Some features have been removed.'], answer: 1, explain: 'They planned two extra weeks for problems and have used only one of them.' },
+      { prompt: 'What could delay the release?', options: ['Late product photos.', 'Problems with the design.', 'A lack of money.', 'Bad customer reviews.'], answer: 0, explain: 'If the team doesn’t get the photos by the end of April, the release will be delayed.' },
+      { prompt: 'What will Peter do today?', options: ['Take the product photos.', 'Call the payment partner.', 'Talk to the marketing team.', 'Write to the customers.'], answer: 2, explain: 'The photos should come from the marketing team, and Peter promises to talk to them today.' },
+      { prompt: 'What does Emma say about the budget?', options: ['The project is over budget.', 'They have spent about sixty percent of it.', 'They need sixty percent more money.', 'All the money has been spent.'], answer: 1, explain: 'The project is within budget: about sixty percent of the money has been spent.' },
+      { prompt: 'What do they decide about gift cards?', options: ['To add them before the release.', 'To add them instead of reviews.', 'Not to add them at all.', 'To add them in the summer.'], answer: 3, explain: 'Peter wants to keep the reviews, so gift cards will be added in the summer.' },
+      { prompt: 'What will happen next Tuesday?', options: ['Peter will be able to try the shop.', 'The shop will be released.', 'Emma will send the photos.', 'The team will start the payment part.'], answer: 0, explain: 'There will be a demo at two o’clock, and Peter will be able to try the shop himself.' },
+      { prompt: 'How will Emma keep Peter updated?', options: ['By phone every Tuesday.', 'In a meeting every month.', 'By email every Friday.', 'In a chat every day.'], answer: 2, explain: 'She will keep him updated by email every Friday.' },
+    ],
+  },
+  {
     slug: 'demo-kristiina-designer',
     tags: ['demo'],
     level: 'B1',
